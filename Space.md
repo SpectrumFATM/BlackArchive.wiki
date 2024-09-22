@@ -1,5 +1,3 @@
-# Space
-
 Space has all sorts of threats!
 
 ## Surviving
