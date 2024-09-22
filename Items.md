@@ -1,4 +1,3 @@
-# Items
 Below you will find all the information you need about the items in the mod.
 
 ## Vortex Manipulator
