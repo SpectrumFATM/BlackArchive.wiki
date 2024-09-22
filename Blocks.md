@@ -23,5 +23,4 @@ When powered these blocks generate an oxygen field within a specified radius. Th
 
 To craft it you must use an astral manipulator. The recipe is as follows.
 
-_(Recipe coming soon to the wiki!)_
-
+![Recipe](https://imgur.com/w7waA3y.png)
