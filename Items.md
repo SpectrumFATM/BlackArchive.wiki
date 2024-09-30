@@ -37,9 +37,9 @@ It's functions include:
 * Melting Ice.
 * Solidifying Powdered Snow.
 
-* Blowing up Creepers (must be sneaking).
-* Disassembling Skeletons and Blazes (must be sneaking).
-* Scanning mobs.
+* Blowing up Creepers.
+* Disassembling Skeletons and Blazes.
+* Scanning mobs (must be sneaking for Creepers, Skeletons and Blazes).
 
 To cycle between variants, place it in a crafting table.
 
