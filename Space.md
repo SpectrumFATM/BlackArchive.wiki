@@ -15,3 +15,7 @@ In space you may be able to find Dalek ships. Inside you will find Dalek Death S
 Think you can take them on? Well beware because Dalek ships are protected by the Nanocloud. Microscopic robots made to turn any living or non living material into Dalek Puppets. Once infected you will slowly begin to become a Dalek Puppet until you eventually die and the puppet takes your place. You can protect yourself from the Nanocloud by killing other Daleks or Dalek Puppets who have a chance of dropping Dalek Bracelets that can prevent and reverse the effects of the Nanocloud.
 
 <img src="https://imgur.com/KlPvUrH.png" height="500"/>
+
+You might also come across the occasional Cyber Ship, equipped with a full team of active Cybermen! Be careful though, Cybermen can call upon Cybermats, small metal creatures used to do their bidding. But careful... or you'll become like them!
+
+<img src="https://imgur.com/wPB9Hnq.png" height=500/>
