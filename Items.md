@@ -45,7 +45,7 @@ To cycle between variants, place it in a crafting table.
 
 It can be crafted with the following recipe.
 
-![Recipe](https://imgur.com/5qRMny6.png)
+<img src="https://imgur.com/8hE4yVA.png" height=216 alt="Recipe"/>
 
 ## Dalek Gun Stick
 When you kill a Dalek there is a chance it will drop a gun stick. Each gun stick has 20 uses and can be recharged by moving into a powered Dalek Ship Core's field. They can also break down doors, however this is configurable in the mod's config.
