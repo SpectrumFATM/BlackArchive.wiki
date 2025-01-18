@@ -18,7 +18,7 @@ You can craft them with the following recipe.
 Fancy giving your TARDIS key a fancy new look? Place it into a crafting table to cycle throng the available options.
 
 ## Stattenheim Remote
-This device can be bound to your TARDIS like a key and can be used to lock and summon your TARDIS anywhere you like. Beware though, your hand break must be off for it to work and you must have unlocked the landing pad upgrade.
+This device can be bound to your TARDIS by stepping inside and right-clicking and can be used to lock and summon your TARDIS anywhere you like. Beware though, your hand break must be off for it to work and you must have unlocked the landing pad upgrade. Please note it cannot be unbound.
 
 It can be crafted with the following recipe.
 
