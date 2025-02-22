@@ -3,6 +3,8 @@ Below you will find all the information you need about the items in the mod.
 ## Vortex Manipulator
 The vortex manipulator is a time and space travel device. It can be used to carry you through space and time to anywhere you desire to go. It does however have a cooldown that is configurable in the config file. It is also restricted to dimensions that the TARDIS can travel to, these can be edited in the Tardis Refined config.
 
+Be careful when travelling with a vortex manipulator, to close to other temporal engines and you could fracture the local time field resulting in a time fissure, these can bring all sorts of nasty things to your door. They can be closed by using the sonic screwdriver's "Interact" setting.
+
 You can craft a vortex manipulator using the following recipe.
 
 ![Recipe](https://imgur.com/qRz6LFS.png)
