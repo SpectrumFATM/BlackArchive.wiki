@@ -16,3 +16,9 @@ To enter a stable temporal orbit around a location you can right click the dimen
 To return, use the fast return switch.
 
 This requires an upgrade in the ARS tree.
+
+## Time Lock
+
+This control freezes all creatures around a TARDIS (the distance can be configured in the mod config). But beware this does cause a significant power drain! Once deactivated or once the power has run out the creatures will be freed.
+
+This requires an upgrade in the ARS tree.
